@@ -1,0 +1,22 @@
+{
+  "appId": "com.sgurivilli.constellation",
+  "appName": "Constellation",
+  "webDir": "www",
+  "backgroundColor": "#2b2f8a",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#2b2f8a",
+    "scrollEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#2b2f8a",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DEFAULT"
+    }
+  }
+}
